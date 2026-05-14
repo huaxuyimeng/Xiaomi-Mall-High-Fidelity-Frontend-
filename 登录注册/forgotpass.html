@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>忘记密码</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="blob"></div>
+    <div class="wrapper">
+        <form id="forgotPasswordForm" action="">
+            <h2>忘记密码</h2>
+            <!-- 输入邮箱 -->
+            <div id="step1" class="step active">
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail-open-outline"></ion-icon></span>
+                    <input type="email" id="email" required placeholder="请输入您的邮箱（Admin@123.com）">
+                    <label>邮箱</label>
+                </div>
+                <button type="button" id="sendEmailButton">发送邮件</button>
+                <div class="message" style="display: none; color: green; text-align: center;"></div>
+                <div class="error-message" style="display: none; color: red; text-align: center;"></div>
+            </div>
+
+            <!-- 显示验证码已发送信息  输出在控制台 -->
+            <div id="step2" class="step" style="display: none;">
+                <p>我们已向您的邮箱发送了一封包含验证码的邮件，请查收。</p>
+                <button type="button" id="goBackButton">返回</button>
+            </div>
+
+            <div class="register-link">
+                <p>还没有账号? <a href="signup.html">点击注册</a></p>
+            </div>
+        </form>
+    </div>
+
+    <!-- 引入Ion Icons 和 JavaScript 文件 -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="forget.js"></script>
+</body>
+
+</html>

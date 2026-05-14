@@ -1,0 +1,64 @@
+/* 全局设置 */
+body {
+    font-family: Arial, sans-serif;
+    /* 设置默认字体为Arial或无衬线字体 */
+    margin: 20px;
+    /* 页面四周的外边距为20px */
+}
+
+/* 订单大盒子（order-w）的样式 */
+.order-w {
+    max-width: 600px;
+    /* 设置最大宽度为600px，以适应不同屏幕尺寸 */
+    margin: auto;
+    /* 水平居中 */
+    background-color: #f9f9f9;
+    /* 背景颜色为浅灰色 */
+    padding: 20px;
+    /* 内边距为20px */
+    border-radius: 5px;
+    /* 圆角边框 */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    /* 添加阴影效果，增强视觉层次感 */
+}
+
+/* 标题样式 */
+h1 {
+    text-align: center;
+    /* 文本居中对齐 */
+}
+
+/* 订单表格顶部样式 */
+table {
+    width: 100%;
+    /* 表格宽度占满父元素 */
+    border-collapse: collapse;
+    /* 边框合并，避免双线效果 */
+    margin-bottom: 20px;
+    /* 底部外边距为20px */
+}
+
+/* 表格头部和单元格的样式 */
+th,
+td {
+    padding: 10px;
+    /* 内边距为10px */
+    text-align: left;
+    /* 文本左对齐 */
+    border-bottom: 1px solid #ddd;
+    /* 下边框为1px的浅灰色实线 */
+}
+
+/* 表格头部特别样式 */
+th {
+    background-color: #f4f4f4;
+    /* 背景颜色为更浅的灰色 */
+}
+
+/* 订单总价样式 */
+.total {
+    text-align: right;
+    /* 文本右对齐 */
+    font-weight: bold;
+    /* 加粗显示 */
+}

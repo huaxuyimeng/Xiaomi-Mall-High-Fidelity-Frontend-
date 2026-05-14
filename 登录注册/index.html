@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录页面</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="blob"></div>
+    <div class="wrapper">
+        <form id="loginForm" action="">
+            <h2>登录</h2>
+
+            <div class="input-box">
+                <span class="icon"><ion-icon name="mail-open-outline"></ion-icon></span>
+                <input type="text" id="usernameOrEmail" required>
+                <label>邮箱或账号</label>
+            </div>
+            <div class="input-box">
+                <span class="icon"><ion-icon name="lock-closed-outline"></ion-icon></span>
+                <input type="password" id="password" required>
+                <label>密码</label>
+            </div>
+            <div class="remeber-forgot">
+                <label>
+                    <input type="checkbox" id="rememberMe"> 记住密码
+                </label>
+                <div class="forgot-box">
+                    <a href="forgotpass.html" style="text-decoration: none;">忘记密码?</a>
+                </div>
+            </div>
+            <button type="submit"><a class="index-button" href="../主页/xiaomishancheng.html">登录</a></button>
+            <div class="register-link">
+                <p>还没有账号? <a href="signup.html">点击注册</a></p>
+            </div>
+            <div class="error-message" style="display: none; color: red; text-align: center;"></div>
+        </form>
+    </div>
+
+    <!-- 引入Ion Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

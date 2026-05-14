@@ -1,0 +1,302 @@
+/* 整个尾部区域的样式设置 */
+.last {
+    background-color: #fff;
+    /* 设置背景颜色为白色 */
+}
+
+/* 服务承诺部分的样式 */
+.last .service {
+    padding: 27px 0;
+    /* 上下内边距为27px，左右为0 */
+    border-bottom: 1px solid #e0e0e0;
+    /* 下边框为1px的浅灰色实线 */
+}
+
+/* 服务列表样式 */
+.last .list-service {
+    margin: 0;
+    /* 移除默认外边距 */
+    padding: 0;
+    /* 移除默认内边距 */
+    list-style-type: none;
+    /* 移除默认列表样式 */
+}
+
+/* 服务列表项的样式 */
+.service .list-service li {
+    display: inline-block;
+    /* 列表项水平排列 */
+    height: 25px;
+    /* 固定高度 */
+    padding: 0 50px;
+    /* 左右内边距为50px */
+}
+
+/* 服务链接样式 */
+.service .list-service a {
+    padding-left: 25px;
+    /* 左内边距为25px */
+    height: 25px;
+    /* 高度与列表项一致 */
+    line-height: 25px;
+    /* 行高与高度一致 */
+    font-size: 16px;
+    /* 字体大小 */
+    color: #616161;
+    /* 文字颜色 */
+    transition: all 0.4s;
+    /* 添加过渡效果 */
+}
+
+/* 服务链接悬停时的颜色变化 */
+.service .list-service a:hover {
+    color: #ff6700;
+    /* 悬停时文字颜色变为橙色 */
+}
+
+/* 快速链接部分的样式 */
+.last .last-links {
+    padding: 40px 0;
+    /* 上下内边距为40px */
+}
+
+/* 每个快速链接列的样式 */
+.last .last-links .col-links {
+    float: left;
+    /* 向左浮动 */
+    width: 160px;
+    /* 宽度为160px */
+    margin: 0;
+    /* 移除外边距 */
+}
+
+/* DL元素的默认样式（从浏览器默认样式继承） */
+dl {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+/* DT元素的默认样式（从浏览器默认样式继承） */
+dt {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+/* 快速链接标题的样式 */
+.last .last-links .col-links dt {
+    margin: -1px 0 13px;
+    /* 上外边距为-1px，下外边距为13px */
+    font-size: 14px;
+    /* 字体大小 */
+    line-height: 1.25;
+    /* 行高 */
+    color: #424242;
+    /* 文字颜色 */
+}
+
+/* 快速链接项的样式 */
+.last .last-links .col-links dd {
+    margin: 0 auto;
+    /* 水平居中 */
+    height: 30px;
+    /* 固定高度 */
+    font-size: 12px;
+    /* 字体大小 */
+}
+
+/* 快速链接中的A标签样式 */
+.last .last-links .col-links a {
+    color: #757575;
+    /* 文字颜色 */
+}
+
+/* 快速链接中的A标签悬停样式 */
+.last .last-links .col-links a:hover {
+    color: #ff6700;
+    /* 悬停时文字颜色变为橙色 */
+}
+
+/* 联系方式部分的样式 */
+.last .last-links .col-contact {
+    float: right;
+    /* 向右浮动 */
+    width: 251px;
+    /* 宽度为251px */
+    border-left: 1px solid #e0e0e0;
+    /* 左边框为1px的浅灰色实线 */
+    text-align: center;
+    /* 文本居中 */
+    color: #616161;
+    /* 文字颜色 */
+}
+
+/* 联系方式中的P标签样式 */
+.last .last-links .col-contact p {
+    margin: 0 0 5px 0;
+    /* 底部外边距为5px */
+    font-size: 12px;
+    /* 字体大小 */
+}
+
+/* 联系电话的样式 */
+.last .last-links .col-contact .phone {
+    font-size: 22px;
+    /* 字体大小 */
+    line-height: 1;
+    /* 行高 */
+    color: #ff6700;
+    /* 文字颜色 */
+}
+
+/* 按钮的通用样式 */
+.btn {
+    display: inline-block;
+    /* 行内块级元素 */
+    width: 158px;
+    /* 宽度 */
+    height: 38px;
+    /* 高度 */
+    padding: 0;
+    /* 移除内边距 */
+    margin: 0;
+    /* 移除外边距 */
+    border: 1px solid #b0b0b0;
+    /* 边框为1px的浅灰色实线 */
+    font-size: 14px;
+    /* 字体大小 */
+    line-height: 38px;
+    /* 行高 */
+    text-align: center;
+    /* 文本居中 */
+    color: #b0b0b0;
+    /* 文字颜色 */
+    cursor: pointer;
+    /* 鼠标指针显示为手型 */
+    transition: all 0.4s;
+    /* 添加过渡效果 */
+}
+
+/* 小按钮样式 */
+.btn-small {
+    width: 118px;
+    /* 更小的宽度 */
+    height: 28px;
+    /* 更小的高度 */
+    font-size: 12px;
+    /* 更小的字体 */
+    line-height: 28px;
+    /* 对应的行高 */
+}
+
+/* 主色调按钮样式 */
+.btn-line-primary {
+    border-color: #ff6700;
+    /* 边框颜色为主色调 */
+    background: #fff;
+    /* 背景颜色为白色 */
+    color: #ff6700;
+    /* 文字颜色为主色调 */
+}
+
+/* 联系方式按钮悬停样式 */
+.col-contact a:hover {
+    color: #fff;
+    /* 悬停时文字颜色变为白色 */
+    background-color: #ff6700;
+    /* 悬停时背景颜色变为橙色 */
+}
+
+/* 特殊列表项的左边框样式 */
+.list-service .last-top {
+    border-left: 1px solid #e0e0e0;
+    /* 左边框为1px的浅灰色实线 */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.site-info .container {
+    position: relative;
+}
+
+
+
+
+
+.site-info .logo {
+    width: 56px;
+    height: 56px;
+    margin-right: 20px;
+    background: url(../image/sub/logo.png) no-repeat;
+    background-size: 56px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+
+.ir {
+    display: block;
+    text-align: left;
+    text-indent: -9999em;
+    overflow: hidden;
+}
+
+
+.site-info .info-text {
+    color: #b0b0b0;
+    padding-left: 77px;
+}
+
+div {
+    display: block;
+}
+
+.site-info {
+    padding: 30px 0;
+    font-size: 12px;
+    background: #fafafa;
+}
+
+.site-info .info-text p {
+    margin: 0;
+    line-height: 18px;
+}
+
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+.site-info .info-text .sites a {
+    color: #757575;
+}
+
+.site-info .info-links {
+    height: 28px;
+    margin: 4px 0 15px;
+    padding-left: 77px;
+}

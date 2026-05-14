@@ -1,0 +1,190 @@
+/* 购物车链接样式 */
+.cart-link {
+    position: relative;
+    /* 为绝对定位的子元素提供参照 */
+    display: inline-block;
+    /* 允许内联元素拥有块级元素的特性 */
+}
+
+/* 弹出框基础样式 */
+.cart-popup {
+    position: absolute;
+    /* 绝对定位，相对于最近的非static定位祖先 */
+    top: 100%;
+    /* 紧贴在父元素下方 */
+    left: 0;
+    /* 左边与父元素对齐 */
+    width: 350px;
+    /* 固定宽度 */
+    background-color: white;
+    /* 白色背景 */
+    padding: 10px;
+    /* 内边距 */
+    border: 1px solid transparent;
+    /* 默认边框透明 */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    /* 添加阴影效果 */
+    opacity: 0;
+    /* 默认透明 */
+    pointer-events: none;
+    /* 防止与隐藏状态下的弹出框交互 */
+    transition: opacity 0.3s ease-in-out, border-color 0.3s ease-in-out;
+    /* 平滑过渡效果 */
+    transform: translateY(10px);
+    /* 初始位置稍微向下偏移 */
+    visibility: hidden;
+    /* 默认隐藏 */
+    z-index: 10;
+    /* 确保弹出框在其他内容之上 */
+}
+
+/* 显示状态下的弹出框样式 */
+.cart-popup.visible {
+    opacity: 1;
+    /* 可见时变为不透明 */
+    pointer-events: auto;
+    /* 允许与弹出框交互 */
+    transform: translateY(0);
+    /* 移动到正确位置 */
+    visibility: visible;
+    /* 显示 */
+    border-color: #ccc;
+    /* 显示时边框颜色 */
+}
+
+/* 弹出框内容容器样式 */
+.popup-content {
+    position: relative;
+    /* 为绝对定位的子元素提供参照 */
+    overflow: hidden;
+    /* 隐藏溢出的内容 */
+}
+
+/* 弹出框文本样式 */
+.popup-content .popup-text {
+    margin: 0;
+    /* 移除外边距 */
+    padding: 10px;
+    /* 内边距 */
+    font-size: 1.2em;
+    /* 字体大小 */
+    text-align: center;
+    /* 文本居中 */
+    color: black;
+    /* 文字颜色 */
+}
+
+/* 当弹出框可见时，显示购物车项目和提交按钮 */
+.cart-popup.visible .popup-content .cart-items li,
+.cart-popup.visible button#submitOrder {
+    opacity: 1;
+    /* 设置为完全不透明 */
+}
+
+/* 购物车项目列表样式 */
+.cart-items {
+    list-style-type: none;
+    /* 移除默认列表样式 */
+    padding: 0;
+    /* 移除默认内边距 */
+    margin: 0;
+    /* 移除默认外边距 */
+}
+
+/* 订单详情样式 */
+.popup-order {
+    position: relative;
+    /* 为绝对定位的子元素提供参照 */
+    width: 100%;
+    /* 宽度占满父元素 */
+    margin: 10px 0;
+    /* 上下外边距 */
+    background: #fff;
+    /* 白色背景 */
+    transition: all 0.2s linear;
+    /* 所有属性的线性过渡 */
+    opacity: 0;
+    /* 默认透明 */
+    transition: opacity 0.3s ease-in-out;
+    /* 不透明度平滑过渡 */
+}
+
+/* 订单详情链接样式 */
+.popup-order a {
+    display: flex;
+    /* 使用弹性布局 */
+    align-items: center;
+    /* 垂直居中 */
+    text-decoration: none;
+    /* 移除默认下划线 */
+}
+
+/* 订单详情图片样式 */
+.popup-order img {
+    width: 100px;
+    /* 图片宽度 */
+    height: auto;
+    /* 自动调整高度 */
+    margin-right: 10px;
+    /* 右侧外边距 */
+}
+
+/* 产品详情样式 */
+.product-details {
+    flex-grow: 1;
+    /* 占用剩余空间 */
+}
+
+/* 产品标题样式 */
+.product-details .title {
+    margin: 0;
+    /* 移除外边距 */
+    text-align: center;
+    /* 文本居中 */
+    color: black;
+    /* 文字颜色 */
+    font-size: 1em;
+    /* 字体大小 */
+}
+
+/* 产品价格样式 */
+.product-details .price {
+    margin: 0;
+    /* 移除外边距 */
+    color: #e4393c;
+    /* 特殊颜色 */
+}
+
+/* 提交订单按钮样式 */
+button#submitOrder {
+    display: block;
+    /* 作为块级元素显示 */
+    width: 100%;
+    /* 宽度占满父元素 */
+    padding: 10px;
+    /* 内边距 */
+    background-color: #e4393c;
+    /* 按钮背景颜色 */
+    color: white;
+    /* 文字颜色 */
+    border: none;
+    /* 移除默认边框 */
+    cursor: pointer;
+    /* 鼠标指针显示为手型 */
+    opacity: 0;
+    /* 默认透明 */
+    transition: opacity 0.3s ease-in-out;
+    /* 不透明度平滑过渡 */
+}
+
+/* 类别标签样式 */
+.category-label {
+    color: #ccc;
+    /* 修改颜色以便可见 */
+    text-decoration: none;
+    /* 移除默认下划线 */
+    line-height: 40px;
+    /* 行高 */
+    cursor: pointer;
+    /* 鼠标指针显示为手型 */
+}

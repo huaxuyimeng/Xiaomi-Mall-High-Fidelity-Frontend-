@@ -1,0 +1,332 @@
+/* 主页主要内容区域的内边距设置 */
+.home-main {
+    padding-top: 4px;
+    /* 设置顶部内边距 */
+    padding-bottom: 12px;
+    /* 设置底部内边距 */
+}
+
+/* 页面主要内容区域背景颜色 */
+.page-main {
+    background: #f5f5f5;
+    /* 设置浅灰色背景 */
+}
+
+/* 广告盒子的高度、外边距和溢出处理 */
+.adv-box {
+    height: 120px;
+    /* 设置广告盒子的高度 */
+    margin: 22px 0;
+    /* 设置上下外边距 */
+    overflow: hidden;
+    /* 隐藏超出盒子内容 */
+}
+
+/* 商品列表项之间的底部间距 */
+.body-main-box {
+    margin-bottom: 8px;
+    /* 设置商品列表项与下一个元素之间的底部间距 */
+}
+
+/* 话题头部样式 */
+.topic .box-hd {
+    position: relative;
+    /* 设置相对定位以允许子元素绝对定位 */
+    height: 58px;
+    /* 设置固定高度 */
+    -webkit-font-smoothing: antialiased;
+    /* 优化字体平滑度 */
+}
+
+/* 话题标题样式 */
+.topic .box-hd .title {
+    float: left;
+    /* 标题左浮动 */
+    margin: 0;
+    /* 移除默认外边距 */
+    font-size: 22px;
+    /* 设置字体大小 */
+    font-weight: 200;
+    /* 设置字体粗细 */
+    line-height: 58px;
+    /* 设置行高以垂直居中 */
+    color: #333;
+    /* 设置文本颜色 */
+}
+
+/* "查看更多"按钮位置 */
+.topic .box-hd .more {
+    position: absolute;
+    /* 绝对定位 */
+    top: 0;
+    /* 置于父容器顶部 */
+    right: 0;
+    /* 置于父容器右侧 */
+}
+
+/* "查看更多"链接样式 */
+.topic .box-hd .more .more-link {
+    font-size: 16px;
+    /* 设置字体大小 */
+    line-height: 58px;
+    /* 设置行高以垂直居中 */
+    color: #424242;
+    /* 设置文本颜色 */
+    -webkit-transition: all 0.4s;
+    /* 添加过渡效果 */
+    transition: all 0.4s;
+    /* 添加过渡效果 */
+}
+
+/* "查看更多"链接悬停时的颜色变化 */
+.topic .box-hd .more a:hover {
+    color: #ff6700;
+    /* 改变鼠标悬停时的颜色 */
+}
+
+/* 商品项样式 */
+.body-item {
+    position: relative;
+    /* 设置相对定位 */
+    z-index: 1;
+    /* 设置堆叠顺序 */
+    float: left;
+    /* 左浮动 */
+    width: 234px;
+    /* 设置宽度 */
+    margin-left: 14px;
+    /* 设置左侧外边距 */
+    margin-bottom: 14px;
+    /* 设置底部外边距 */
+    background: #fff;
+    /* 设置白色背景 */
+    -webkit-transition: all 0.2s linear;
+    /* 添加过渡效果 */
+    transition: all 0.2s linear;
+    /* 添加过渡效果 */
+}
+
+/* 左侧大商品项的高度 */
+.body-item-l {
+    height: 614px;
+    /* 设置高度 */
+}
+
+/* 中等尺寸商品项的高度和内边距 */
+.body-item-m {
+    height: 246px;
+    /* 设置高度 */
+    padding: 34px 0 20px;
+    /* 设置上、下内边距 */
+}
+
+/* 另一种中等尺寸商品项的高度和移除内边距 */
+.body-item-m-2 {
+    height: 300px;
+    /* 设置高度 */
+    padding: 0;
+    /* 移除内边距 */
+}
+
+/* 左右两侧商品项的公共样式 */
+.body-item-right,
+.body-item-left {
+    float: left;
+    /* 左浮动 */
+    height: 614px;
+    /* 设置高度 */
+    margin: 0;
+    /* 移除外边距 */
+    padding: 0;
+    /* 移除内边距 */
+    list-style-type: none;
+    /* 移除列表样式 */
+}
+
+/* 特定情况下左右两侧商品项的额外样式 */
+.body-main-box .body-item-right,
+.body-main-box .body-item-left {
+    margin: 0 0 -14px 0;
+    /* 调整外边距 */
+}
+
+/* 行元素的左边距 */
+.row {
+    margin-left: -14px;
+    /* 设置左边距 */
+}
+
+/* 商品分类标题样式（重复定义，应合并到之前相同的选择器中） */
+.topic .box-hd .title {
+    margin: 0;
+    /* 移除外边距 */
+    font-size: 22px;
+    /* 设置字体大小 */
+    font-weight: 200;
+    /* 设置字体粗细 */
+    height: 58px;
+    /* 设置高度 */
+    line-height: 58px;
+    /* 设置行高 */
+    color: #333;
+    /* 设置文本颜色 */
+}
+
+/* 左侧商品图片样式 */
+.body-item-left .body-item img {
+    width: 234px;
+    /* 设置宽度 */
+}
+
+/* 小尺寸商品项的图片样式 */
+.body-item-m-2 .figure-img,
+.body-item-m-2 .figure-img img {
+    width: 160px;
+    /* 设置宽度 */
+    height: 160px;
+    /* 设置高度 */
+}
+
+/* 中等尺寸商品项的图片样式 */
+.body-item-m .figure-img {
+    width: 150px;
+    /* 设置宽度 */
+    height: 150px;
+    /* 设置高度 */
+    margin: 0 auto 18px;
+    /* 设置上下内边距 */
+}
+
+/* 小尺寸商品项标题样式 */
+.body-item-m-2 .title {
+    margin: 0 10px 2px;
+    /* 设置外边距 */
+}
+
+/* 中等尺寸商品项标题样式 */
+.body-item-m .title {
+    margin: 0 10px;
+    /* 设置外边距 */
+    font-size: 14px;
+    /* 设置字体大小 */
+    font-weight: 400;
+    /* 设置字体粗细 */
+    color: #333;
+    /* 设置文本颜色 */
+}
+
+/* 价格显示样式 */
+.price {
+    text-align: center;
+    /* 文本居中 */
+    margin: 0 10px 10px;
+    /* 设置外边距 */
+    color: #ff6700;
+    /* 设置文本颜色 */
+}
+
+/* 商品名称居中显示 */
+.brick-list .title {
+    text-align: center;
+    /* 文本居中 */
+}
+
+/* 删除线样式 */
+.del {
+    text-align: center;
+    /* 文本居中 */
+    color: #b0b0b0;
+    /* 设置文本颜色 */
+    text-decoration: line-through;
+    /* 添加删除线 */
+}
+
+/* 描述信息样式 */
+.desc {
+    text-align: center;
+    /* 文本居中 */
+    margin: 0 10px 10px;
+    /* 设置外边距 */
+    height: 18px;
+    /* 设置高度 */
+    font-size: 12px;
+    /* 设置字体大小 */
+    color: #b0b0b0;
+    /* 设置文本颜色 */
+}
+
+/* 动画延时 */
+.body-item-right li {
+    -webkit-transition: all .3s;
+    /* 添加Webkit浏览器前缀的过渡效果 */
+    transition: all .3s;
+    /* 添加标准的过渡效果 */
+}
+
+/* 右侧商品项链接样式 */
+.body-item-right a {
+    text-decoration: none;
+    /* 移除下划线 */
+    text-align: -webkit-match-parent;
+    /* 文本对齐方式继承自父级 */
+}
+
+/* 右侧商品项链接中的图片样式 */
+.body-item-right a img {
+    margin: 0 34px;
+    /* 设置左右外边距 */
+}
+
+/* 右侧商品项标题样式 */
+.body-item-right .title {
+    text-align: center;
+    /* 文本居中 */
+    text-overflow: ellipsis;
+    /* 当文本溢出时用省略号表示 */
+    white-space: nowrap;
+    /* 强制文本在一行内显示 */
+    overflow: hidden;
+    /* 隐藏溢出的文本 */
+}
+
+/* "查看更多"部分的无序列表样式 */
+.more ul {
+    display: block;
+    /* 作为块级元素显示 */
+    list-style-type: disc;
+    /* 设置列表项目符号为实心圆点 */
+    margin-block-start: 1em;
+    /* 设置上外边距 */
+    margin-block-end: 1em;
+    /* 设置下外边距 */
+    margin-inline-start: 0px;
+    /* 设置左外边距 */
+    margin-inline-end: 0px;
+    /* 设置右外边距 */
+    padding-inline-start: 40px;
+    /* 设置左内边距 */
+}
+
+/* "查看更多"部分的标签列表样式 */
+.more .tab-list {
+    margin: 0;
+    /* 移除外边距 */
+    padding: 16px 0 0;
+    /* 设置上内边距 */
+    list-style-type: none;
+    /* 移除列表样式 */
+    font-size: 16px;
+    /* 设置字体大小 */
+}
+
+/* 分类商品列表默认隐藏 */
+.category-items {
+    display: none;
+    /* 默认隐藏 */
+}
+
+/* 默认显示穿戴设备分类商品 */
+.category-items.wearables {
+    display: block;
+    /* 显示 */
+}

@@ -1,0 +1,70 @@
+/* 代码来源于小米官网 */
+/* 盒子浮动效果 */
+
+/* 定义.hvr-float类的基础样式 */
+.hvr-float {
+    display: inline-block;
+    /* 元素作为行内块级元素显示 */
+    vertical-align: middle;
+    /* 垂直居中对齐 */
+    -webkit-transform: perspective(1px) translateZ(0);
+    /* 添加透视效果并确保在z轴上没有位移（针对Webkit浏览器） */
+    transform: perspective(1px) translateZ(0);
+    /* 添加透视效果并确保在z轴上没有位移 */
+    box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+    /* 添加几乎不可见的阴影以触发硬件加速 */
+    -webkit-transition-duration: 0.3s;
+    /* 过渡效果持续时间为0.3秒（针对Webkit浏览器） */
+    transition-duration: 0.3s;
+    /* 过渡效果持续时间为0.3秒 */
+    -webkit-transition-property: transform;
+    /* 指定仅transform属性应用过渡效果（针对Webkit浏览器） */
+    transition-property: transform;
+    /* 指定仅transform属性应用过渡效果 */
+    -webkit-transition-timing-function: ease-out;
+    /* 使用ease-out计时函数使动画结束时减速（针对Webkit浏览器） */
+    transition-timing-function: ease-out;
+    /* 使用ease-out计时函数使动画结束时减速 */
+}
+
+/* 当鼠标悬停、聚焦或激活.hvr-float元素时应用的样式 */
+.hvr-float:hover,
+.hvr-float:focus,
+.hvr-float:active {
+    -webkit-transform: translateY(-2px);
+    /* 在y轴方向向上移动2px（针对Webkit浏览器） */
+    transform: translateY(-2px);
+    /* 在y轴方向向上移动2px */
+}
+
+/* 盒子阴影效果 */
+
+/* 定义.hvr-shadow类的基础样式 */
+.hvr-shadow {
+    display: inline-block;
+    /* 元素作为行内块级元素显示 */
+    vertical-align: middle;
+    /* 垂直居中对齐 */
+    -webkit-transform: perspective(1px) translateZ(0);
+    /* 添加透视效果并确保在z轴上没有位移（针对Webkit浏览器） */
+    transform: perspective(1px) translateZ(0);
+    /* 添加透视效果并确保在z轴上没有位移 */
+    box-shadow: 0 0 1px rgba(0, 0, 0, 0.3);
+    /* 添加轻微的阴影效果 */
+    -webkit-transition-duration: 0.2s;
+    /* 过渡效果持续时间为0.2秒（针对Webkit浏览器） */
+    transition-duration: 0.2s;
+    /* 过渡效果持续时间为0.2秒 */
+    -webkit-transition-property: box-shadow;
+    /* 指定仅box-shadow属性应用过渡效果（针对Webkit浏览器） */
+    transition-property: box-shadow;
+    /* 指定仅box-shadow属性应用过渡效果 */
+}
+
+/* 当鼠标悬停、聚焦或激活.hvr-shadow元素时应用的样式 */
+.hvr-shadow:hover,
+.hvr-shadow:focus,
+.hvr-shadow:active {
+    box-shadow: 0 10px 10px -10px rgba(0, 0, 0, 0.5);
+    /* 应用更明显的阴影效果，但保持视觉上的平衡 */
+}

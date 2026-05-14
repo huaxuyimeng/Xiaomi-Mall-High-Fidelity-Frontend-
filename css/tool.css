@@ -1,0 +1,122 @@
+/* 大盒子样式 */
+.sidebar-container {
+    position: fixed;
+    top: 50%;
+    left: 20px;
+    /* 放置在左边 */
+    transform: translateY(-50%);
+    /* 垂直居中 */
+    width: 260px;
+    /* 包含侧边栏和弹出框的总宽度 */
+    height: auto;
+    z-index: 1000;
+    /* 确保整个容器处于最顶层 */
+    pointer-events: none;
+    /* 允许点击穿透到下面的内容 */
+}
+
+/* 侧边栏样式 */
+.sidebar {
+    width: 60px;
+    /* 更窄 */
+    background-color: #f4f4f4;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    float: left;
+    /* 让侧边栏靠左浮动 */
+    pointer-events: auto;
+    /* 恢复侧边栏内的交互 */
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    position: relative;
+    transition: background-color 0.3s, width 0.3s;
+    white-space: nowrap;
+    width: 60px;
+    /* 初始宽度 */
+    text-align: center;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+.sidebar a:hover {
+    background-color: #ff6700;
+    /* 悬停时变橙色 */
+    width: 40px;
+    /* 鼠标悬停时展开宽度 */
+}
+
+.sidebar a span {
+    display: inline-block;
+    opacity: 1;
+    transition: opacity 0.3s;
+}
+
+
+/* 弹出框样式 */
+.popup {
+    display: none;
+    position: absolute;
+    right: -200px;
+    /* 相对于侧边栏的位置，向右偏移 */
+    top: 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    width: 80px;
+    z-index: 1;
+    /* 在大盒子内保持正常层级 */
+}
+
+.popup img {
+    display: block;
+    float: right;
+    margin: 0 auto 10px;
+    /* 图片居中对齐 */
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.popup p {
+    margin: 0;
+    text-align: center;
+}
+
+.sidebar a:hover .popup {
+    display: block;
+}
+
+.content {
+    margin-left: 280px;
+    /* 考虑到大盒子的宽度 */
+    padding: 16px;
+}
+
+@media screen and (max-width: 768px) {
+    .sidebar-container {
+        left: 10px;
+    }
+
+    .content {
+        margin-left: 270px;
+    }
+
+    /* 移动端调整 */
+}
+
+@media screen and (max-height: 450px) {
+    .sidebar a {
+        font-size: 12px;
+    }
+}
